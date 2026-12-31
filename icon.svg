@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="24" y="24" width="464" height="464" rx="92" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="10"/>
+  <!-- Subtle flow nodes in background -->
+  <circle cx="118" cy="148" r="14" fill="#22c55e" fill-opacity="0.85"/>
+  <circle cx="394" cy="148" r="14" fill="#f97316" fill-opacity="0.85"/>
+  <circle cx="394" cy="364" r="14" fill="#a855f7" fill-opacity="0.85"/>
+  <path d="M 134 148 C 210 148, 220 256, 256 256 M 256 256 C 300 256, 320 148, 378 148 M 256 256 C 300 256, 320 364, 378 364"
+        fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="10" stroke-linecap="round"/>
+  <!-- Crisp Sigma glyph -->
+  <path d="M 332 146 H 178 L 266 256 L 178 366 H 332"
+        fill="none" stroke="url(#accent)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
